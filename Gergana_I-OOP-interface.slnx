@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Gergana_I-OOP-interface/Gergana_I-OOP-interface.csproj" />
+  <Project Path="zad2-inteface/zad2-inteface.csproj" />
+  <Project Path="zad3-interface/zad3-interface.csproj" />
+  <Project Path="zad4-interface/zad4-interface.csproj" />
+  <Project Path="zad5-interface/zad5-interface.csproj" />
+</Solution>
